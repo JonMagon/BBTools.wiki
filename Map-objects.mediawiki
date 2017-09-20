@@ -1,0 +1,32 @@
+{|
+|+Table of object classes
+!Class ID (decimal)
+!Description
+|-
+|0
+|Indestructible tree
+|-
+|5
+|Tree
+|-
+|6
+|Spruce
+|-
+|83
+|Mushroom
+|-
+|98
+|Flag
+|-
+|103
+|Human
+|-
+|143
+|Campfire
+|-
+|159
+|Gob
+|-
+|171
+|Cow
+|}
