@@ -12,6 +12,9 @@
 |6
 |Spruce
 |-
+|78
+|Wheat
+|-
 |83
 |Mushroom
 |-
@@ -20,6 +23,9 @@
 |-
 |103
 |Human
+|-
+|111
+|Chicken
 |-
 |143
 |Campfire
