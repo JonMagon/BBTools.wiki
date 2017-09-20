@@ -25,7 +25,7 @@
 |Campfire
 |-
 |159
-|Gob
+|Goblet
 |-
 |171
 |Cow
