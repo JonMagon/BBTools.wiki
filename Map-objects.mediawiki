@@ -89,7 +89,7 @@ struct MapObject
 |6
 |Spruce
 |-
-|55
+|58
 |Corpse
 |-
 |78
