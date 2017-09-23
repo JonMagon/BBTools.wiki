@@ -89,6 +89,21 @@ struct MapObject
 |6
 |Spruce
 |-
+|7
+|Fire
+|-
+|25
+|Crate
+|-
+|33
+|Egg (zombie spawner)
+|-
+|36
+|Spike
+|-
+|37
+|Skulls (mine)
+|-
 |58
 |Corpse
 |-
