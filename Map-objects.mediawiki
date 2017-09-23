@@ -7,6 +7,9 @@
 |0
 |Indestructible tree
 |-
+|2
+|Peasant hut
+|-
 |5
 |Tree
 |-
