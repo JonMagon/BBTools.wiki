@@ -104,6 +104,12 @@ struct MapObject
 |37
 |Skulls (mine)
 |-
+|38
+|Gas mold
+|-
+|41
+|Airstrik
+|-
 |58
 |Corpse
 |-
