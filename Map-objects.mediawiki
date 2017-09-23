@@ -12,6 +12,9 @@
 |6
 |Spruce
 |-
+|55
+|Corpse
+|-
 |78
 |Wheat
 |-
