@@ -7,6 +7,9 @@
 |0
 |Indestructible tree
 |-
+|1
+|Church
+|-
 |2
 |Peasant hut
 |-
