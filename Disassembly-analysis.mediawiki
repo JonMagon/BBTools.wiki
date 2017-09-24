@@ -1,0 +1,36 @@
+== Enable cheat mode ==
+.text:0040C4B2 xrefs to a string "CHEAT" at address .data:00486E14
+
+Look at that
+```
+.text:0040C49B A1 A0 42 48 00                       mov     eax, dword_4842A0
+.text:0040C4A0 85 C0                                test    eax, eax
+.text:0040C4A2 74 18                                jz      short loc_40C4BC
+.text:0040C4A4 6A 02                                push    2
+.text:0040C4A6 B9 70 5B 5C 00                       mov     ecx, offset unk_5C5B70
+.text:0040C4AB 6A 06                                push    6
+.text:0040C4AD 68 76 02 00 00                       push    276h
+.text:0040C4B2 68 14 6E 48 00                       push    offset aCheat   ; "CHEAT"
+.text:0040C4B7 E8 A4 40 02 00                       call    DrawString
+```
+
+The jump will be taken if dword_4842A0 was equal 0, not taken otherwise.
+
+So rename dword_4842A0 to cheat_mode and set value equal to 1.
+
+After that run the game, you will see inscription "CHEAT" at the top right corner of the screen. It means that cheat mode is enabled.
+
+{|
+|+Cheats (to be completed)
+|Effect
+|Action
+|-
+|Unlimited gold
+|[G]
+|-
+|Duplicate object last created
+|[C]
+|-
+|Remove the fog of war
+|[Ctrl] + [F6]
+|}
