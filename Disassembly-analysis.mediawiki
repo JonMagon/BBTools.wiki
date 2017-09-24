@@ -14,7 +14,7 @@ Look at that
 .text:0040C4B7 E8 A4 40 02 00                       call    DrawString
 ```
 
-The jump will be taken if dword_4842A0 was equal 0, not taken otherwise.
+The jump (jz) will be taken if dword_4842A0 was equal 0, not taken otherwise.
 
 So rename dword_4842A0 to cheat_mode and set value equal to 1.
 
