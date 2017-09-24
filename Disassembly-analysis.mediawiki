@@ -16,7 +16,7 @@ Look at that
 
 The jump (jz) will be taken if dword_4842A0 was equal 0, not taken otherwise. So dword_4842A0 is flag.
 
-Rename dword_4842A0 to cheat_mode and set value equal to 1.
+Rename dword_4842A0 to cheat_mode and set value equal to 1. Apply patch to beasts.exe
 
 Then run the game. Inscription "CHEAT" at the top right corner of the screen means that cheat mode is enabled.
 
