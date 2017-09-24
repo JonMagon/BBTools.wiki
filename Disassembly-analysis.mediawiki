@@ -14,9 +14,9 @@ Look at that
 .text:0040C4B7 E8 A4 40 02 00                       call    DrawString
 ```
 
-The jump (jz) will be taken if dword_4842A0 was equal 0, not taken otherwise. So dword_4842A0 is flag.
+The jump (jz) will be taken if dword_4842A0 was equal 0, not taken otherwise. So dword_4842A0 is a flag turns on/off cheat mode.
 
-Rename dword_4842A0 to cheat_mode and set value equal to 1. Apply patch to beasts.exe
+Rename dword_4842A0 to cheat_mode and set value equal to 1. Apply patches to beasts.exe
 
 Then run the game. Inscription "CHEAT" at the top right corner of the screen means that cheat mode is enabled.
 
