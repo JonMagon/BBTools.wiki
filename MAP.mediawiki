@@ -1,0 +1,31 @@
+{|
+!Offsets (hex)
+!Data type
+!Length
+!Name
+|-
+|0x00
+|char[]
+|0x03
+|signature
+|-
+|0x03
+|char[]
+|0x05
+|version
+|-
+|0x08
+|null-terminated string
+|0x40
+|mission name
+|-
+|0x48
+|byte
+|0x01
+|size_x
+|-
+|0x49
+|byte
+|0x01
+|size_y
+|}
