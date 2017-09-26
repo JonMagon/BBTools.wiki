@@ -50,7 +50,7 @@
 |Mushroom
 |-
 |98
-|Flag
+|Flagpost
 |-
 |103
 |Villager
