@@ -53,7 +53,7 @@
 |Flag
 |-
 |103
-|Human
+|Villager
 |-
 |111
 |Chicken
