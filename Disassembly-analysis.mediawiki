@@ -1,7 +1,7 @@
 == Enable cheat mode ==
 .text:0040C4B2 xrefs to a string "CHEAT" at address .data:00486E14
 
-Look at that
+Look at this
 ```
 .text:0040C49B A1 A0 42 48 00                       mov     eax, dword_4842A0
 .text:0040C4A0 85 C0                                test    eax, eax
